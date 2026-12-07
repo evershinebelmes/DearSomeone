@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dear Someone | For the feelings words cannot express</title>
+
+<meta name="description" content="Thoughtful desserts, heartfelt letters, and little surprises made to bring people closer.">
+
+<style>
+
+:root {
+
+  --cream: #fffaf5;
+
+  --rose: #ead2d0;
+
+  --pink: #b77c80;
+
+  --wine: #653c46;
+
+  --ink: #49363a;
+
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+
+  margin: 0;
+
+  background: var(--cream);
+
+  color: var(--ink);
+
+  font-family: Georgia, serif;
+
+}
+
+nav {
+
+  padding: 20px 8%;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  border-bottom: 1px solid #eaded8;
+
+}
+
+.logo { font-size: 23px; letter-spacing: 2px; color: var(--wine); }
+
+nav a {
+
+  color: var(--wine);
+
+  text-decoration: none;
+
+  margin-left: 22px;
+
+  font-size: 13px;
+
+}
+
+.hero {
+
+  min-height: 570px;
+
+  padding: 90px 8%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  background:
+
+    linear-gradient(#fffaf5d9, #fffaf5e8),
+
+    radial-gradient(ellipse at center, #e9c9c6, #f7eae2 65%, #fffaf5);
+
+}
+
+.hero-inner { max-width: 700px; }
+
+.eyebrow {
+
+  text-transform: uppercase;
+
+  letter-spacing: 4px;
+
+  font: 11px Arial, sans-serif;
+
+  color: var(--pink);
+
+}
+
+h1 {
+
+  color: var(--wine);
+
+  font-size: clamp(48px, 9vw, 82px);
+
+  font-weight: normal;
+
+  margin: 20px 0 10px;
+
+}
+
+.tagline { font-size: 19px; font-style: italic; }
+
+.hero p { line-height: 1.8; max-width: 520px; margin: 25px auto; }
+
+.btn {
+
+  display: inline-block;
+
+  padding: 14px 27px;
+
+  background: var(--wine);
+
+  color: white;
+
+  text-decoration: none;
+
+  font: 12px Arial, sans-serif;
+
+  letter-spacing: 1px;
+
+  margin-top: 15px;
+
+}
+
+section { padding: 75px 8%; text-align: center; }
+
+h2 {
+
+  font-size: 35px;
+
+  font-weight: normal;
+
+  color: var(--wine);
+
+  margin: 10px 0 20px;
+
+}
+
+.intro { max-width: 690px; margin: auto; line-height: 1.9; }
+
+.soft { background: #f4e7e2; }
+
+.cards {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+
+  gap: 20px;
+
+  max-width: 950px;
+
+  margin: 35px auto 0;
+
+}
+
+.card {
+
+  background: var(--cream);
+
+  padding: 30px 22px;
+
+  border: 1px solid #eadbd5;
+
+}
+
+.symbol { font-size: 35px; margin-bottom: 15px; }
+
+.card h3 { color: var(--wine); font-weight: normal; font-size: 21px; }
+
+.card p { font-size: 14px; line-height: 1.7; }
+
+.steps {
+
+  max-width: 650px;
+
+  margin: 30px auto;
+
+  text-align: left;
+
+  line-height: 2;
+
+}
+
+.steps li { padding-left: 8px; margin-bottom: 8px; }
+
+.note {
+
+  max-width: 650px;
+
+  margin: 25px auto 0;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+
+}
+
+.contact { background: var(--wine); color: #fffaf5; }
+
+.contact h2 { color: #fffaf5; }
+
+.contact a { color: #fffaf5; }
+
+.contact .btn { background: #fffaf5; color: var(--wine); }
+
+footer {
+
+  padding: 25px;
+
+  text-align: center;
+
+  font-size: 12px;
+
+  color: #80666a;
+
+}
+
+@media(max-width:600px) {
+
+  nav { flex-direction: column; gap: 14px; }
+
+  nav a { margin: 0 8px; }
+
+  section { padding: 60px 7%; }
+
+  .hero { min-height: 490px; padding: 65px 7%; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+  <div class="logo">Dear Someone</div>
+
+  <div>
+
+    <a href="#story">Our Story</a>
+
+    <a href="#collection">Collection</a>
+
+    <a href="#order">How to Order</a>
+
+  </div>
+
+</nav>
+
+<header class="hero">
+
+  <div class="hero-inner">
+
+    <div class="eyebrow">A little something, from the heart</div>
+
+    <h1>Dear Someone</h1>
+
+    <div class="tagline">For the feelings words cannot express.</div>
+
+    <p>
+
+      Thoughtfully prepared desserts, heartfelt letters, and little
+
+      surprises to make someone feel loved, appreciated, and remembered.
+
+    </p>
+
+    <a class="btn" href="#collection">DISCOVER OUR COLLECTION</a>
+
+  </div>
+
+</header>
+
+<section id="story">
+
+  <div class="eyebrow">A note from us</div>
+
+  <h2>Every feeling deserves to be expressed.</h2>
+
+  <p class="intro">
+
+    Dear Someone was created for people who find it difficult to express
+
+    their feelings and for those who simply want to make someone feel
+
+    special. Through desserts made with care, thoughtful packaging, and
+
+    personal letters, we hope to bring people closer — one little
+
+    delivery at a time.
+
+  </p>
+
+</section>
+
+<section class="soft" id="collection">
+
+  <div class="eyebrow">Made with heart</div>
+
+  <h2>A little something for someone.</h2>
+
+  <p class="intro">
+
+    Whether it's a sweet confession, a simple thank-you, or a reminder
+
+    that someone is loved, there's a little something for every feeling.
+
+  </p>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <div class="symbol">🍰</div>
+
+      <h3>Thoughtful Treats</h3>
+
+      <p>Sweet little desserts prepared to make someone's day brighter.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">✉️</div>
+
+      <h3>Personal Letters</h3>
+
+      <p>Your words, your message, and your feelings — delivered with care.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">🎀</div>
+
+      <h3>Surprise Packages</h3>
+
+      <p>Carefully arranged little gifts for the people who matter.</p>
+
+    </div>
+
+  </div>
+
+  <p class="note">
+
+    Have something in mind? Message us to discuss available treats,
+
+    packages, and personalized requests.
+
+  </p>
+
+</section>
+
+<section>
+
+  <div class="eyebrow">For every kind of connection</div>
+
+  <h2>Who is it for?</h2>
+
+  <div class="cards">
+
+    <div class="card">
+
+      <div class="symbol">♡</div>
+
+      <h3>Someone you love</h3>
+
+      <p>Make an ordinary day feel a little more special.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">🌷</div>
+
+      <h3>Someone you miss</h3>
+
+      <p>Send a little love, even from miles away.</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="symbol">💌</div>
+
+      <h3>Someone you admire</h3>
+
+      <p>Say what you've been keeping in your heart.</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="soft" id="order">
+
+  <div class="eyebrow">It's simple</div>
+
+  <h2>How to Order</h2>
+
+  <ol class="steps">
+
+    <li>Browse our Facebook page and choose a gift.</li>
+
+    <li>Contact us by phone or send us a message on Messenger.</li>
+
+    <li>Share your preferred gift, message, and delivery details.</li>
+
+    <li>Choose whether to reveal your identity or remain anonymous.</li>
+
+    <li>We'll discuss the details and arrange your order.</li>
+
+  </ol>
+
+  <p class="note">
+
+    Ordering from abroad? You can arrange a surprise delivery for
+
+    someone in the Philippines, too.
+
+  </p>
+
+</section>
+
+<section class="contact" id="contact">
+
+  <div class="eyebrow">Your feelings, delivered</div>
+
+  <h2>Let's make someone's day.</h2>
+
+  <p>For inquiries, orders, and complete anonymity, contact us directly.</p>
+
+  <p><strong>0955 277 0189</strong></p>
+
+  <a class="btn" href="https://www.facebook.com/share/1Chgwenv5E/?mibextid=wwXIfr" target="_blank" rel="noopener">
+
+    MESSAGE US ON FACEBOOK
+
+  </a>
+
+</section>
+
+<footer>
+
+  Dear Someone · For the feelings words cannot express.
+
+</footer>
+
+</body>
+
+</html>
